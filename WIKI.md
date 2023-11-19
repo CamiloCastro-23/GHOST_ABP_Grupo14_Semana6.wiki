@@ -1,4 +1,4 @@
-## Funcionalidades bajo prueba
+## Funcionalidades bajo prueba usando VRT
 
 A continuación, se listan las funcionalidades seleccionadas para este **ciclo de pruebas de regresión visual (VRT)**, así como los escenarios de prueba de cada funcionalidad
 
