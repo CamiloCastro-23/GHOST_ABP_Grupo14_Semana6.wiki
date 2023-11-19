@@ -128,4 +128,4 @@ En este escenario, el usuario inicia sesión en Ghost, accede a la configuració
 
 
 #### Nota:
-La suite de pruebas que corresponde a las funcionalidades anteriormente mencionadas se implementará con **Cypress**
+La suite de pruebas que corresponde a las funcionalidades anteriormente mencionadas se implementaron con **Cypress**
